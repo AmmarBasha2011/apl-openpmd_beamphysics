@@ -1,0 +1,20 @@
+{
+  "name": "openpmd_beamphysics",
+  "package": "openpmd-beamphysics",
+  "version": "1.0.0",
+  "title": "مكتبة openpmd_beamphysics — مكتبة beamphysics للغة APL للغة APL",
+  "description": "مكتبة beamphysics للغة APL. كلمات عربية للغة APL تلف حزمة beamphysics.",
+  "entry": "openpmd_beamphysics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openpmd-beamphysics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openpmd_beamphysics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openpmd_beamphysics"
+}
